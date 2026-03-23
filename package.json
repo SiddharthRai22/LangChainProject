@@ -1,0 +1,20 @@
+{
+  "name": "langchain-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Siddharth",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/community": "0.3.49",
+    "@langchain/core": "0.3.66",
+    "@langchain/google-genai": "0.2.16",
+    "express": "5.1.0",
+    "dotenv": "^16.6.1",
+    "langchain": "^0.3.30"
+  }
+}
